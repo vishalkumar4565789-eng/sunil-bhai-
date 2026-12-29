@@ -1,1 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stock learners official</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
 
+    body {
+      background-color: #f4f7fb;
+      display: flex;
+      justify-content: center;
+      padding: 20px 12px;
+      color: #222;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 440px;
+      background-color: #ffffff;
+      border-radius: 20px;
+      padding: 28px 20px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0, 120, 255, 0.08);
+    }
+
+    .header-title {
+      font-size: 1.7rem;
+      font-weight: 800;
+      color: #f1c40f;
+      letter-spacing: 0.5px;
+      margin-bottom: 14px;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #c2185b;
+      line-height: 1.4;
+      margin-bottom: 22px;
+    }
+
+    .profile-wrapper {
+      width: 140px;
+      height: 140px;
+      margin: 0 auto 24px;
+      border-radius: 50%;
+      padding: 4px;
+      background: linear-gradient(135deg, #f1c40f, #ff9800);
+      overflow: hidden;
+    }
+
+    .profile-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      display: block;
+      background-color: #e9ecef;
+    }
+
+    .cta-button {
+      display: block;
+      width: 100%;
+      padding: 16px 20px;
+      margin-bottom: 24px;
+      border-radius: 50px;
+      border: 3px solid #f1c40f;
+      background: linear-gradient(90deg, #007bff, #e91e63);
+      color: #ffffff;
+      font-size: 1.05rem;
+      font-weight: 700;
+      text-decoration: none;
+      letter-spacing: 0.5px;
+      box-shadow: 0 6px 18px rgba(0, 123, 255, 0.25);
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .cta-button:hover {
+      transform: translateY(-2px);
+      opacity: 0.95;
+    }
+
+    .feature-card {
+      background-color: #f9fbfe;
+      border: 1px solid #d6e4f0;
+      border-radius: 16px;
+      padding: 18px 16px;
+      margin-bottom: 14px;
+      font-size: 1rem;
+      font-weight: 600;
+      line-height: 1.45;
+      box-shadow: 0 4px 12px rgba(0, 123, 255, 0.06);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .feature-green {
+      color: #00b87c;
+    }
+
+    .feature-purple {
+      color: #6a1b9a;
+    }
+
+    .community-text {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: #d35400;
+      line-height: 1.45;
+      margin: 22px 0 18px;
+    }
+
+    .brand-footer {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #0088cc;
+      letter-spacing: 0.5px;
+      margin-bottom: 20px;
+    }
+
+    .disclaimer-box {
+      border: 1px solid #f1c40f;
+      background-color: #fffdf5;
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.78rem;
+      line-height: 1.45;
+      color: #333;
+      text-align: center;
+    }
+
+    .disclaimer-box strong {
+      color: #f39c12;
+    }
+  </style>
+</head>
+<body>
+
+  <main class="container">
+    <h1 class="header-title">📚 YOUR BRAND NAME 📚</h1>
+
+    <p class="subtitle">
+      Explore Market Fundamentals with Free Educational Resources
+    </p>
+
+    <div class="profile-wrapper">
+      <!-- Upload your image as profile.jpg in the same folder -->
+      <img src="https://i.ibb.co/v62kZ0DJ/e-Tf-ERXP3n-Habu-IY58z-A8-PWwfzuyq-4l-XTAzlgp-TATq5p3gb-LFshwzwg-HWJSm-A421jbhhjz-Br3l3-E45-XDdem-U7-H1v.jpg" alt="Profile Photo" />
+    </div>
+
+    <a href="https://t.me/+fhB2Ihoe4YAxMmY1" target="_blank" rel="noopener noreferrer" class="cta-button">
+      JOIN FREE TELEGRAM
+    </a>
+
+    <div class="feature-card feature-green">
+      <span>✅</span>
+      <span>Discover Structured Financial Education &amp; Basics</span>
+    </div>
+
+    <div class="feature-card feature-purple">
+      <span>📈</span>
+      <span>Learn Market Analysis &amp; Risk Management</span>
+    </div>
+
+    <p class="community-text">
+      Join our community to access free guides, tutorials, and learning resources focused on market education.
+    </p>
+
+    <div class="brand-footer">
+    </div>
+
+    <div class="disclaimer-box">
+      <strong>Disclaimer:</strong> This website is strictly for educational purposes and is not registered with any financial regulator. Nothing here constitutes investment advice, recommendations, or guaranteed returns. Trading and investing carry financial risk.
+    </div>
+  </main>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1957784371871894');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1957784371871894&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</body>
+</html>
